@@ -1,0 +1,11 @@
+Flask
+fastapi
+uvicorn
+sqlalchemy
+sqlite
+passlib
+python-dotenv
+pydantic
+cryptography
+pytest
+httpx
